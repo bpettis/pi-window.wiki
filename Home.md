@@ -139,6 +139,7 @@ This is out of order from how I actually did things, but the smarter thing at th
 <img src="https://user-images.githubusercontent.com/79371825/162840455-37805158-51ec-46e6-9a69-24b0fec8399b.jpeg" alt="a photo of the untreated wood frame with a curtain rod at the top and feet things at the bottom" width="500">
 
 At this point, the thing was technically a frame for my "window" but it looked _super_ ugly and I wanted it to look at least a bit better. So I bought some pre-made window moulding and because I simply cannot be asked to figure out miter angles, some pre-made window corners:
+
 <img src="https://user-images.githubusercontent.com/79371825/162840919-74ce833c-aaa8-4c6e-9f7e-48399e9b5f3e.jpeg" alt="premade window moulding cut to the size and shape of the window frame" width="500">
 <img src="https://user-images.githubusercontent.com/79371825/162840960-3cc1e3d6-2df6-478c-af63-11ef21138e37.jpeg" alt="premade moulding corners" width="500">
 
