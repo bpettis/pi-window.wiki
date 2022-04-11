@@ -34,7 +34,7 @@ As it turns out, this chonky WiFi adapter is pretty power hungry, and the Raspbe
 
 Based on some cursory Googling, the ALFA adapter uses as much as 500mA, and the Pi generally wants around 700mA, so the poor off-brand power brick just couldn't keep up. Swapping it out fixed the problem right away. This does, unfortunately, mean that I have to have two separate power cables for this whole window; the USB port built in to the TV doesn't put out enough voltage. If I just coughed up the $10-15 to buy a smaller WiFi dongle, this whole trouble could be averted, but I'm stubborn and in too deep at this point.
 
-![IMG_4886](https://user-images.githubusercontent.com/79371825/162836981-f037de33-b614-4f5e-8ac5-18a3c0e10447.jpeg)
+<img src="https://user-images.githubusercontent.com/79371825/162836981-f037de33-b614-4f5e-8ac5-18a3c0e10447.jpeg" alt="a photo of the back of a TV with a raspberry pi velcroed to it" width="500">
 
 
 
@@ -109,3 +109,49 @@ As one final note, I had to rotate the display because the TV is placed sideways
 Okay so once that was up and running, I just had to build the actual window...
 
 ### Building the Window Frame (aka Ben doesn't know how to build stuff properly)
+
+I had a loose idea of how I wanted to build this thing, but really didn't do as much advanced planning as I should have... and instead figured out a lot of things along the way. It's just like they always say - measure once and cut twice!
+
+<img src="https://user-images.githubusercontent.com/79371825/162839418-c448dba3-09af-490f-9359-0bcaf54cbc71.jpeg" alt="a flatscreen TV on the floor with a crude wood frame in front of it" width="500">
+
+I started by taking the stand off the TV and approximating how large of a frame I wanted. I knew I needed to leave a bit of extra space so that the buttons could still be operated (the TV did not come with a remote). The lumber is just some short 2x4s from the bin at Home Depot. If I had an actual garage and a scrap pile, I'm sure I could have found what I needed there. 
+
+<img src="https://user-images.githubusercontent.com/79371825/162839711-2984bdd2-7f7c-417b-af78-ba330b0660c4.jpeg" alt="a photo of a dog looking at a pile of lumber next to a TV" width="500">
+
+I cut the pieces down to size, sanded them, and attached them with some large screws. To keep the TV from falling out the front of the window frame, I found some furniture anchors that I was supposed to use to keep some bookshelves from toppling over onto me, but never actually installed:
+
+<img src="https://user-images.githubusercontent.com/79371825/162839836-72158f47-9efb-4b7d-b123-99d6dc45e384.jpeg" alt="some furniture anchors" width="500">
+
+<img src="https://user-images.githubusercontent.com/79371825/162839867-b93ed8c3-dbb4-4bbd-b89a-745d7c4b7a64.jpeg" alt="the furniture anchor screwed into the window frame" width="500">
+
+Finally I haphazardly put some scrap wood on the back of the frame--to keep the TV from falling out the back. 
+
+<img src="https://user-images.githubusercontent.com/79371825/162840682-5b05dda0-adbc-4ecd-8c26-eac4e768fa03.jpeg" alt="a close up image of a piece of scrap wood screwed into the back of the frame" width="500">
+<img src="https://user-images.githubusercontent.com/79371825/162840212-2e6b3049-78c4-4286-b8a6-ef835f12eb5f.jpeg" alt="a close up image of a piece of scrap wood screwed into the back of the frame" width="500">
+
+At this point I was thinking to myself, "wow, this doesn't look half bad!" (In fact, it looked 75% bad)
+
+<img src="https://user-images.githubusercontent.com/79371825/162840292-adb6d451-183b-47de-9284-f294a7234db2.jpeg" alt="the back of the TV held in place with scrap wood" width="500">
+<img src="https://user-images.githubusercontent.com/79371825/162840320-290609d7-3124-4c2f-a191-45b0ae499ec0.jpeg" alt="the front of the TV held in place with furniture anchors" width="500">
+
+This is out of order from how I actually did things, but the smarter thing at this point would have been to think more about how this frame would actually sit and how the curtain would me mounted. I ended up using some more scraps to make some feet things, and also added in this curtain rod kit that I had bought:
+
+<img src="https://user-images.githubusercontent.com/79371825/162840455-37805158-51ec-46e6-9a69-24b0fec8399b.jpeg" alt="a photo of the untreated wood frame with a curtain rod at the top and feet things at the bottom" width="500">
+
+At this point, the thing was technically a frame for my "window" but it looked _super_ ugly and I wanted it to look at least a bit better. So I bought some pre-made window moulding and because I simply cannot be asked to figure out miter angles, some pre-made window corners:
+<img src="https://user-images.githubusercontent.com/79371825/162840919-74ce833c-aaa8-4c6e-9f7e-48399e9b5f3e.jpeg" alt="premade window moulding cut to the size and shape of the window frame" width="500">
+<img src="https://user-images.githubusercontent.com/79371825/162840960-3cc1e3d6-2df6-478c-af63-11ef21138e37.jpeg" alt="premade moulding corners" width="500">
+
+Finally I stained all the wood, glued the moulding to the frame, only had one major screw-up with measuring, and likely only inhaled _some_ toxic fumes!
+<img src="https://user-images.githubusercontent.com/79371825/162841117-b666f23c-8f73-4c2b-b1ca-c890876d5097.jpeg" alt="the stained wood of the window frame on top of a blue tarp" width="500">
+<img src="https://user-images.githubusercontent.com/79371825/162841180-c6458016-2577-4bf3-9e88-dccfdbe7809b.jpeg" alt="a close up image of two glued pieces of wood that did not line up" width="500">
+
+The last step was to add some curtains, and then bring the thing in to liven up the office!
+
+<img src="https://user-images.githubusercontent.com/79371825/162841655-d36ae522-54ca-465c-8ada-ed5e3649881a.jpeg" alt="a photo of a fake window that is actually a TV" width="300">
+<img src="https://user-images.githubusercontent.com/79371825/162841675-ad3c6674-25cf-46cb-b0d7-9b934bc6c180.jpeg" alt="a photo of a fake window that is actually a TV" width="300">
+<img src="https://user-images.githubusercontent.com/79371825/162841687-6eb560c9-1c0a-4762-8c10-80451fc9f964.jpeg" alt="a photo of a fake window that is actually a TV" width="300">
+
+Are there things I could have done better? Yes, absolutely!
+Am I going to go back and fix them? Almost certainly not!
+Am I still proud of what I've done? Yes, absolutely!
