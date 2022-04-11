@@ -143,14 +143,15 @@ At this point, the thing was technically a frame for my "window" but it looked _
 <img src="https://user-images.githubusercontent.com/79371825/162840960-3cc1e3d6-2df6-478c-af63-11ef21138e37.jpeg" alt="premade moulding corners" width="500">
 
 Finally I stained all the wood, glued the moulding to the frame, only had one major screw-up with measuring, and likely only inhaled _some_ toxic fumes!
+
 <img src="https://user-images.githubusercontent.com/79371825/162841117-b666f23c-8f73-4c2b-b1ca-c890876d5097.jpeg" alt="the stained wood of the window frame on top of a blue tarp" width="500">
 <img src="https://user-images.githubusercontent.com/79371825/162841180-c6458016-2577-4bf3-9e88-dccfdbe7809b.jpeg" alt="a close up image of two glued pieces of wood that did not line up" width="500">
 
 The last step was to add some curtains, and then bring the thing in to liven up the office!
 
-<img src="https://user-images.githubusercontent.com/79371825/162841655-d36ae522-54ca-465c-8ada-ed5e3649881a.jpeg" alt="a photo of a fake window that is actually a TV" width="300">
-<img src="https://user-images.githubusercontent.com/79371825/162841675-ad3c6674-25cf-46cb-b0d7-9b934bc6c180.jpeg" alt="a photo of a fake window that is actually a TV" width="300">
-<img src="https://user-images.githubusercontent.com/79371825/162841687-6eb560c9-1c0a-4762-8c10-80451fc9f964.jpeg" alt="a photo of a fake window that is actually a TV" width="300">
+<img src="https://user-images.githubusercontent.com/79371825/162841655-d36ae522-54ca-465c-8ada-ed5e3649881a.jpeg" alt="a photo of a fake window that is actually a TV" width="250">
+<img src="https://user-images.githubusercontent.com/79371825/162841675-ad3c6674-25cf-46cb-b0d7-9b934bc6c180.jpeg" alt="a photo of a fake window that is actually a TV" width="250">
+<img src="https://user-images.githubusercontent.com/79371825/162841687-6eb560c9-1c0a-4762-8c10-80451fc9f964.jpeg" alt="a photo of a fake window that is actually a TV" width="250">
 
 Are there things I could have done better? Yes, absolutely!
 Am I going to go back and fix them? Almost certainly not!
