@@ -108,7 +108,7 @@ As one final note, I had to rotate the display because the TV is placed sideways
 
 Okay so once that was up and running, I just had to build the actual window...
 
-### Building the Window Frame (aka Ben doesn't know how to build stuff properly)
+## Building the Window Frame (aka Ben doesn't know how to build stuff properly)
 
 I had a loose idea of how I wanted to build this thing, but really didn't do as much advanced planning as I should have... and instead figured out a lot of things along the way. It's just like they always say - measure once and cut twice!
 
