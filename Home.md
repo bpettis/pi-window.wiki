@@ -39,3 +39,73 @@ Based on some cursory Googling, the ALFA adapter uses as much as 500mA, and the 
 
 
 ### Playing Videos
+
+The video player script itself was actually incredibly straightforward. The basic gist is that it grabs a random line from [playlist.txt](https://github.com/bpettis/pi-window/blob/main/playlist.txt) and passes that URL along to VLC. Because we're playing a stream, it should (in theory) keep playing indefinitely. 
+
+```
+#! /bin/bash
+
+echo "Starting fake window..."
+
+echo "Setting DISPLAY variable..."
+export DISPLAY=':0'
+
+playlist_name="/home/pi/pi-window/playlist.txt"
+video_count=1
+
+echo "Attempting to launch VLC"
+# Pick a random line from the playlist and send that to VLC
+cvlc -f --aspect-ratio=9:16 $(shuf -n $video_count $playlist_name)
+
+# --aspect-ratio=9:16
+
+echo "Goodbye!"
+```
+
+The `shuf` is what does the magic. And by magic, I mean just selecting a random line from the specified file. I am using `cvlc` instead of `vlc` just to keep the GUI from popping open briefly before playback starts. The `--aspect-ratio` flag does exactly what you might expect, and forces an aspect ratio. In this case, I'm forcing a weird value to get the image to fit the screen when it's sideways. It does stretch the image, which is something I want to figure out how to fix.
+
+
+One important note is to set the `DISPLAY` environment variable. This ensures that when the script is called from a different context (one without a display), the video still is output on the HDMI display. Additionally, when testing and connecting to the Pi over SSH, it's important to also set this variable:
+
+`export DISPLAY=':0'`
+
+VLC is able to "play" video as ASCII which is neat and interesting, but not what we're going for. 
+
+Next, all I had to do was get the script to run at boot. For some reason, this is something I am notoriously bad at. It's probably because I've never taken the time to learn how to "properly" run scheduled script on a Raspberry Pi, but I always struggle with getting this to work. At first, I tried a simple cron job:
+`@reboot /bin/sleep 30 && /home/pi/pi-window/start.sh &`
+
+And this didn't work. I assumed it was something wrong with how the script was starting, so I tried creating a systemd service instead:
+
+```
+# Copy this file to /etc/systemd/system/window.service
+
+[Install]
+WantedBy=multi-user.target
+
+[Unit]
+Description=Fake Window
+Wants=graphical.target
+After=graphical.target
+
+[Service]
+Type=idle
+User=pi
+Environment=DISPLAY=:0
+ExecStart=/home/pi/pi-window/start.sh
+ExecStartPre=/bin/sleep 10
+```
+I did a `chmod 644` on the file and all the `systemctl enable` stuff, and still couldn't get it to work automatically. The service _did_ run when I manually started it after boot by running `systemctl restart window.service` but I couldn't get the scheduling to work so that it would start after boot. In retrospect, I think I needed to increase the `ExecStartPre` time to be even greater than 10 seconds.
+
+In fact, that's basically what I ended up doing anyways when I went back to using cron to start the window:
+
+`@reboot /bin/sleep 120 && /home/pi/pi-window/start.sh &`
+
+I added this line to my crontab by running `crontab -e`
+
+I increased the delay all the way to 2 minutes (120 seconds), which is more than what is needed but I'm not too worried about precision. The default desktop image is a nice waterfront picture to look at before the stream starts. It's important to include the `&` at the end of the line because otherwise it will hang the system waiting for start.sh to finish (which it will not until the stream ends... which it won't).
+
+As one final note, I had to rotate the display because the TV is placed sideways. Because I have the desktop environment, I was able to use the Raspberry Pi OS display options GUI to rotate the display
+
+Okay so once that was up and running, I just had to build the actual window...
+
+### Building the Window Frame (aka Ben doesn't know how to build stuff properly)
